@@ -57,7 +57,12 @@ La carpeta visualizaciones contiene las visualizaciones pedidas por el enunciado
 
 ## 7. Resultados
 
-CAMBIAR. Añadir los resultados oportunos
+A partir de las visualizaciones generadas sobre el conjunto de datos integrado (2005–2026), se extraen las siguientes conclusiones principales:
+
+- **Crecimiento histórico y shocks externos:** Las pernoctaciones hoteleras en Alicante presentan una tendencia estructural al alza durante todo el periodo (pasando de ~115.000 mensuales en 2005–2007 a superar las 200.000 en 2025–2026), interrumpida únicamente por el estancamiento de la crisis de 2008–2012 y el desplome puntual por el cierre sanitario de primavera de 2020.
+- **Patrón estacional y procedencia:** La mayor afluencia se concentra en verano (pico en agosto con 78,2 mil viajeros de media) y la menor en invierno (mínimo en enero con 41,3 mil). El turismo nacional presenta una fuerte estacionalidad estival, mientras que el turismo extranjero mantiene un flujo más estable a lo largo del año.
+- **Reducción progresiva de la estacionalidad:** El coeficiente de variación anual de las pernoctaciones ha descendido del ~40 % en 2009–2013 al 21,8 %–23 % en 2024–2025, reflejando una desestacionalización impulsada por la demanda internacional fuera de verano.
+- **Impacto de las condiciones meteorológicas:** La temperatura media mensual muestra una correlación lineal positiva fuerte con el grado de ocupación hotelera ($r = 0{,}80$), actuando como principal motor del ciclo estacional. Por el contrario, las precipitaciones apenas influyen en la ocupación mensual ($r = -0{,}10$).
 
 ## 8. Referencias
 
