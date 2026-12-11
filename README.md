@@ -37,7 +37,14 @@ Datos climatológicos históricos utilizados para obtener la temperatura media y
 
 ## 5. Estructura del repositorio
 
-CAMBIAR. Añadir la estructura final
+El repositorio está dividido en 3 directorios principales:
+diseño_datos: contiene los 3 modelos pedidos por el enunciado de la práctica, el conceptual, el físco y el lógico. Tanto imágenes como el código sql
+
+Pentaho_etl contiene todos los archivos relacionados con la limpieza mediante Pentaho Data Integration todos los jobs etl junto los datos de entrada el código .sql para generar las tablas y el Docker.txt con las instrucciones para levantar Docker
+
+transformacion contiene tanto el notebook encargado de la transformación y reutilización de datos como sus salidas .rdf y .ttl 
+
+La carpeta visualizaciones contiene las visualizaciones pedidas por el enunciado de la práctica que nos permiten resolver nuestras preguntas propuestas.
 
 ## 6. Instrucciones de ejecución
   - Driver MySQL en Pentaho: Meter el archivo "mysql-connector-java-8.0.17.jar" dentro de la carpeta lib/ de tu Pentaho (pdi-ce-10.2.0.0-222) antes de abrir Spoon.
