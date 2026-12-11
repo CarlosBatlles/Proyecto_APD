@@ -40,8 +40,13 @@ Datos climatológicos históricos utilizados para obtener la temperatura media y
 CAMBIAR. Añadir la estructura final
 
 ## 6. Instrucciones de ejecución
+  - Driver MySQL en Pentaho: Meter el archivo "mysql-connector-java-8.0.17.jar" dentro de la carpeta lib/ de tu Pentaho (pdi-ce-10.2.0.0-222) antes de abrir Spoon.
 
-CAMBIAR. Añadir las instrucciones para usar Pentaho y ejecutar el trabajo
+  - Levantar MySQL con Docker: Lanzar los comandos de "docker.txt" en la terminal para arrancar el contenedor y crear las tablas, se usa el puerto 3306, tenerlo libre
+
+  - Ejecutar el Job: Abrir Spoon, cargar "00_ejecutar_ETL.kjb", sin mover los archivos de sus carpetas para no romper las rutas relativas, y dale al Run.
+
+  - Comprobar y listo: Verificar que todos los pasos salgan en verde sin errores en el log inferior y ya estará la base de datos terminada.
 
 ## 7. Resultados
 
