@@ -1,0 +1,5 @@
+docker run -d --name mysql-dw -e MYSQL_ROOT_PASSWORD=root -e MYSQL_DATABASE=turismo_clima_alicante -p 3306:3306 mysql:8.0
+
+docker exec -i mysql-dw mysql -uroot -proot turismo_clima_alicante < crear_tablas.sql
+
+docker start mysql-dw
